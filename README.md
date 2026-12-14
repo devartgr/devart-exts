@@ -1,11 +1,11 @@
-# DevArt Exts for Joomla
+# DevArt Exts
 
 Modular Joomla 6 content tools for reusable snippets, syntax-highlighted code blocks, and trusted raw embeds.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.4.3-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.4.4-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -17,18 +17,25 @@ The package ships one administrator component, six plugins, and one site module.
 
 ---
 
-## Version 1.4.3
+## Version 1.4.4
 
-DevArt Exts **1.4.3** is the current **public** release.
+DevArt Exts **1.4.4** is the current public release.
 
-### Highlights in 1.4.3
+### Highlights
+
+- First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
+- GitHub repository renamed to `devartgr/devart-exts` — update server, changelog, and info URLs updated
+- Administrator Dashboard: GitHub / JED / Demo hubs plus project support note
+
+Safe update from **1.4.3**. No database migrations. Shortcode syntax unchanged.
+
+### Highlights from 1.4.3
 
 - Snippet create/edit and backup import require Configure (`core.admin`)
 - Iframe-safe HTML whitelist sanitization on snippet save/import
 - Streaming backup import (up to 100 MB); package update preserves disabled plugins
 - `mod_devartsource` Dispatcher / services; installer script traits; media-relative admin CSS
-
-Safe update from **1.4.2**. No database migrations. Shortcode syntax unchanged.
 
 ### Highlights from 1.4.2
 
@@ -104,17 +111,13 @@ Package ID: `pkg_devart_exts`
 
 ## Installation
 
-Download the latest release:
-
-[`pkg_devart_exts_v1.4.3.zip`](https://github.com/devartgr/joomla-devart-exts/releases/download/v1.4.3/pkg_devart_exts_v1.4.3.zip)
-
-Install via **System → Install → Extensions**.
+Download the package ZIP from the [GitHub releases](https://github.com/devartgr/devart-exts/releases) page and install via **System → Install → Extensions**.
 
 On fresh install the package enables the six shipped plugins. Updates preserve each plugin’s enabled state.
 
-### Upgrade from 1.4.2 / 1.4.1 / 1.4.0 / 1.3.1 / 1.3.0 / 1.1.8
+### Upgrade from 1.4.3 / 1.4.2 / 1.4.1 / 1.4.0 / 1.3.1 / 1.3.0 / 1.1.8
 
-Install the 1.4.3 package ZIP over your existing installation. No manual database fixes are required.
+Install the 1.4.4 package ZIP over your existing installation. No manual database fixes are required.
 
 - Existing Social Share / Open Graph plugins from old Exts builds are removed on update if still present
 - Standalone `pkg_devartsource` is retired safely; `mod_devartsource` instances are preserved
@@ -127,7 +130,7 @@ Install the 1.4.3 package ZIP over your existing installation. No manual databas
 
 Updates are **package-only**. The package manifest owns the Joomla update server:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-exts/main/update.xml`
+`https://raw.githubusercontent.com/devartgr/devart-exts/main/update.xml`
 
 All extensions update together as one package.
 
@@ -181,15 +184,18 @@ Repository validation does not replace Joomla runtime QA.
 
 ---
 
-## Integrity (1.4.3)
+## Integrity (1.4.4)
 
 | | |
 |---|---|
-| **File** | `pkg_devart_exts_v1.4.3.zip` |
-| **SHA-256** | `95f095e7145f1d2dda07e564e19d31f3d39d01ffa902ce066c8935dc0b1f2ff2` |
+| **File** | `pkg_devart_exts_v1.4.4.zip` |
+| **SHA-256** | `419905e15156328de1a24f0a8ed8c2bf58e0bc81523ee340f3761690ebf0882e` |
 
 ---
 
 ## License
 
 GNU General Public License version 3 or later.
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+Joomla! is a registered trademark of Open Source Matters, Inc.

@@ -2,20 +2,20 @@
 <updates>
     <update>
         <name>DevArt Exts</name>
-        <description>DevArt Exts for Joomla - Modular content tools</description>
+        <description>Reusable HTML, code blocks and trusted embeds.</description>
         <element>pkg_pkg_devart_exts</element>
         <type>package</type>
         <client>site</client>
-        <version>1.4.3</version>
-        <infourl title="DevArt Exts">https://github.com/devartgr/joomla-devart-exts</infourl>
+        <version>1.4.4</version>
+        <infourl title="DevArt Exts">https://github.com/devartgr/devart-exts</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-exts/releases/download/v1.4.3/pkg_devart_exts_v1.4.3.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-exts/releases/download/v1.4.4/pkg_devart_exts_v1.4.4.zip</downloadurl>
         </downloads>
-        <sha256>95f095e7145f1d2dda07e564e19d31f3d39d01ffa902ce066c8935dc0b1f2ff2</sha256>
+        <sha256>419905e15156328de1a24f0a8ed8c2bf58e0bc81523ee340f3761690ebf0882e</sha256>
         <tags>
             <tag>stable</tag>
         </tags>
-        <changelogurl>https://raw.githubusercontent.com/devartgr/joomla-devart-exts/main/changelog.xml</changelogurl>
+        <changelogurl>https://raw.githubusercontent.com/devartgr/devart-exts/main/changelog.xml</changelogurl>
         <targetplatform name="joomla" version="6.*" />
         <php_minimum>8.3.0</php_minimum>
         <maintainer>Kostas Stathopoulos</maintainer>

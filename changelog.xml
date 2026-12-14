@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devart_exts</element>
+        <type>package</type>
+        <version>1.4.4</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devartgr/devart-exts — update server, changelog, and info URLs updated</item>
+            <item>Administrator Dashboard: GitHub / JED / Demo hubs plus project support note</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devart_exts package only</item>
+        </note>
+    </changelog>
+
 
     <changelog>
         <element>pkg_devart_exts</element>
