@@ -4,7 +4,7 @@ Modular Joomla 6 content tools for reusable snippets, syntax-highlighted code bl
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.4.5-orange)
+![Release](https://img.shields.io/badge/Version-1.4.4-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -17,22 +17,18 @@ The package ships one administrator component, six plugins, and one site module.
 
 ---
 
-## Version 1.4.5
+## Version 1.4.4
 
-DevArt Exts **1.4.5** is the current public release.
+DevArt Exts **1.4.4** is the current public release.
 
 ### Highlights
-
-- Security fix
-
-Safe update from **1.4.4**. No database migrations. Shortcode syntax unchanged.
-
-### Highlights from 1.4.4
 
 - First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
 - Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
 - GitHub repository renamed to `devartgr/devart-exts` — update server, changelog, and info URLs updated
 - Administrator Dashboard: GitHub / JED / Demo hubs plus project support note
+
+Safe update from **1.4.3**. No database migrations. Shortcode syntax unchanged.
 
 ### Highlights from 1.4.3
 
@@ -119,9 +115,9 @@ Download the package ZIP from the [GitHub releases](https://github.com/devartgr/
 
 On fresh install the package enables the six shipped plugins. Updates preserve each plugin’s enabled state.
 
-### Upgrade from 1.4.4 / 1.4.3 / 1.4.2 / 1.4.1 / 1.4.0 / 1.3.1 / 1.3.0 / 1.1.8
+### Upgrade from 1.4.3 / 1.4.2 / 1.4.1 / 1.4.0 / 1.3.1 / 1.3.0 / 1.1.8
 
-Install the 1.4.5 package ZIP over your existing installation. No manual database fixes are required.
+Install the 1.4.4 package ZIP over your existing installation. No manual database fixes are required.
 
 - Existing Social Share / Open Graph plugins from old Exts builds are removed on update if still present
 - Standalone `pkg_devartsource` is retired safely; `mod_devartsource` instances are preserved
@@ -188,12 +184,12 @@ Repository validation does not replace Joomla runtime QA.
 
 ---
 
-## Integrity (1.4.5)
+## Integrity (1.4.4)
 
 | | |
 |---|---|
-| **File** | `pkg_devart_exts_v1.4.5.zip` |
-| **SHA-256** | `947e64db32321cc5bf50d414a08080d7fa7c43caf5267c829a3f72d1e419aab2` |
+| **File** | `pkg_devart_exts_v1.4.4.zip` |
+| **SHA-256** | `419905e15156328de1a24f0a8ed8c2bf58e0bc81523ee340f3761690ebf0882e` |
 
 ---
 
